@@ -1,67 +1,46 @@
-# Ninoslava-Miljkovic
-My professional profile and data analytics projects
-## About
+Hi, I'm Ninoslava Miljkovic
+Aspiring BI Developer | Data Analytics | Data Quality | Power Query
 
-Hi, I'm `Ninoslava Miljkovic`. I have worked on a real estate data project focused on consolidating records from multiple sources, standardizing fields and formats, checking data quality, and structuring datasets for analytical reporting.
+I am interested in data analytics, business intelligence, and building structured, reliable data solutions.
 
-I am currently building my skills in Business Intelligence and data analytics—working with Power BI, data modeling, Power Query, and DAX to turn messy, fragmented data into clear metrics, reliable reports, and practical takeaways for decision-making.
+My practical experience includes working on a large-scale real estate data consolidation project involving more than 10 million source records from two cadastral data sources.
 
-## Kratko na srpskom
+The project involved analyzing complex data relationships, consolidating records at parcel level, standardizing information, and developing automated data processing logic using Excel and Power Query (M language).
 
-Zdravo, ja sam `Ninoslava Miljković`. Radila sam na projektu obrade i objedinjavanja podataka o nepokretnostima, sa fokusom na standardizaciju, kontrolu kvaliteta i pripremu podataka za izveštavanje. Trenutno se usavršavam u oblasti poslovne inteligencije i Power BI-ja kako bih neuređene podatke pretvarala u jasne izveštaje i korisne pokazatelje za odlučivanje.
+I particularly enjoy solving complex data problems, identifying inconsistencies, designing transformation logic, and turning fragmented information into structured datasets ready for analysis.
 
----
+Technical Skills
+Excel: Advanced data analysis and data processing
+Power Query: Data transformation, cleaning, consolidation and M language
+Data Modeling: Relational structures, 1:N and N:M relationships
+Data Quality: Data validation, consistency checks and standardization
+Currently Learning
+SQL
+Power BI
+DAX
+Business Intelligence and analytical data modeling
+Areas of Interest
+Business Intelligence Development
+Data Analytics
+Data Transformation and ETL
+Data Quality and Data Governance
+Real Estate Data Analytics
+Featured Projects
 
-# Real Estate & Data Quality Analytics — Power BI Demo Project
+Real Estate Data Consolidation
 
-> **Data Disclaimer:** This is a demonstration project built on **100% synthetic (mock) data**. The business scenario is inspired by hands-on experience consolidating and validating real estate records, and no real individuals, addresses, parcels, cases, or confidential/internal documents are included in this repository.
+A practical project focused on consolidating large-scale cadastral data, resolving structural data challenges, and developing automated ownership-related data processing logic.
 
-## 1. Business Problem
-Organizations managing real estate records often deal with fragmented spreadsheets, inconsistent naming and formats, missing values, duplicates, and conflicting statuses or deadlines. Without a unified data model and clear data quality metrics, stakeholders struggle to answer:
-* How many parcels and buildings exist by municipality and property type?
-* What share of records is complete and reliable for reporting?
-* Where do discrepancies or unverified records concentrate?
-* How are cases distributed (resolved, in progress, overdue), and what is the average resolution time?
+Power BI Data Quality Demo
 
-## 2. Data Sources & Data Model
-This demo model uses synthetic tables representing core real estate and case-tracking entities:
-* **Parcels** — `Parcel ID`, cadastral municipality, area, intended use;
-* **Buildings / Structures** — `Building ID`, `Parcel ID`, property type, area, year built;
-* **Rights** — `Building ID`, right holder, right type, ownership/right share;
-* **Cases** — case number, intake date, status, resolution date;
-* **Calendar** — date, year, month, quarter.
+A demonstration project using synthetic data to explore data modeling, data quality metrics, and analytical reporting.
 
-### Modeling Focus
-* Defining core entities, keys, and relationships across parcels, buildings, rights, and cases;
-* Separating current state from time-based trends via a dedicated calendar table;
-* Tracking completeness, duplicates, and data discrepancies systematically.
+Professional Goal
 
-## 3. Data Preparation & Cleaning (Power Query)
-Data preparation focuses on:
-* Consolidating records from multiple source tables;
-* Standardizing labels, codes, dates, and data formats;
-* Detecting and resolving duplicate records;
-* Checking completeness and flagging inconsistent or missing fields.
+My goal is to develop expertise in Business Intelligence Development, combining data transformation, analytical modeling, automation, and business-oriented problem solving.
 
-## 4. Key DAX Measures & KPIs
-* **Parcel & Building Counts** (total and broken down by municipality, type, or use);
-* **Total Area** across categories and locations;
-* **% Complete Records** — share of records passing key completeness checks;
-* **Discrepant / Unverified Records** — highlighting data quality gaps by area;
-* **Case Status Breakdown** — resolved, in progress, and overdue cases;
-* **Average Case Resolution Time** and monthly trends.
+Ukratko
 
-## 5. Key Takeaways for Decision-Makers
-* Pinpoints municipalities or record groups with the highest share of incomplete or conflicting data;
-* Surfaces case bottlenecks and deadline breaches over time;
-* Helps prioritize data remediation and operational follow-up where impact is highest.
+Bavim se obradom, analizom i konsolidacijom podataka. Imam praktično iskustvo na projektu objedinjavanja više od 10 miliona izvornih katastarskih podataka, uz primenu naprednog Excela i Power Query M jezika.
 
-## 6. Limitations & Production Considerations
-* Because this project uses synthetic data, it demonstrates analytical modeling and data quality thinking rather than a live production system;
-* A production deployment would require governed data pipelines, automated validation rules, clear reconciliation workflows, and strict access/data-security controls.
-
-## 7. Repository Structure
-* `/data` — synthetic sample datasets or templates;
-* `/report` — Power BI report file (`.pbix`) and/or project files;
-* `/screenshots` — report page screenshots;
-* `README.md` — project documentation.
+Trenutno razvijam znanja iz SQL-a, Power BI-ja i poslovne inteligencije, sa ciljem profesionalnog usmerenja ka BI Development-u.
